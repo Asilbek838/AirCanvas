@@ -18,7 +18,7 @@ Draw in the air using a webcam, thumb, and index finger pinch.
 
 ## Controls
 - Pinch thumb + index finger: draw
-- `1`, `2`, `3`: change color
+- `1`, `2`, `3`, `4` : change color
 - `c`: clear canvas
 - `q`: quit
 
